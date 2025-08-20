@@ -1,0 +1,54 @@
+.grid-container {
+  display: grid;
+  grid-template-columns:auto auto auto;
+  gap: 5px;
+  background-color: rgb(248, 248, 248);
+  padding: 10px;
+  font-size: 100px;
+}
+.grid-container div {
+  padding: 10px;
+}
+
+.item1{
+    grid-column-start: 1;
+    grid-column-end: 4;
+    background-color: rgb(109, 134, 227);
+}
+.item2{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    background-color: rgb(173, 82, 82);
+}
+
+.item3{
+    grid:3;
+    background-color: blue;
+}
+.item4{
+    grid: 4;
+    background-color: yellow;
+}
+.item5{
+    grid: 5;
+    background-color: blueviolet;
+}
+.item6{
+    grid: 6;
+    background-color: greenyellow;
+}
+.item7{
+    grid: 7;
+    background-color: orange;
+}
+.item8{
+    grid: 8;
+    background-color: rgb(38, 183, 166);
+}
+
+.item9{
+    grid: 9;
+    background-color: brown;
+}
